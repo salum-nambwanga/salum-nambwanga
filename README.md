@@ -11,6 +11,8 @@ I taught Mathematics and Physics in Tanzanian secondary schools for over 15 year
 
 **Tools:** Stata, R, SPSS, NVivo, Excel
 
-**Projects:** coming soon
+**Projects:**
+- [NECTA results analysis](https://github.com/salum-nambwanga/necta-results-analysis): Form Two and Form Four results for Kimadoi Secondary School and Itigi DC, 2022 to 2026 (real published data)
+- [School early-warning model](https://github.com/salum-nambwanga/school-early-warning-model): flags students at risk of falling behind (R, synthetic data)
 
 **Connect:** [LinkedIn](https://www.linkedin.com/in/salum-nambwanga) · [ORCID](https://orcid.org/0009-0005-5229-4666)
